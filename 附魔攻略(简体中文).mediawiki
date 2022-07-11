@@ -17,8 +17,10 @@
 
 另外关于有人提到的RNG附魔，这个在前期做一件满属性装备的确好用，但想做更多的装备......且RNG附魔也并不能让你的装备达到满属性，最终还是要使用村民中心。
 
-MCBBS帖子：https://www.mcbbs.net/thread-869706-1-1.html
-Bilibili专栏：https://www.bilibili.com/read/cv9565707
+
+另外，本文也发表于其他网站。
+MCBBS：https://www.mcbbs.net/thread-869706-1-1.html
+Bilibili：https://www.bilibili.com/read/cv9565707
 
 
 '''前提'''
@@ -1070,9 +1072,6 @@ Bilibili专栏：https://www.bilibili.com/read/cv9565707
 再观察一下，会发现第3步和第6步的费用差距比较大，基于规则4，我们尝试优化一下。
 
 
-
-
-总附魔费用：45级，总经验值：761
 
 
 {| style="border-spacing:0;margin:auto;width:17.59cm;"

@@ -170,8 +170,8 @@ Other Protection
 (3 Prior Work Penalty, Highest exp level:9, Total exp level:27)
 
 
+Chest+Leggings(NO Swift Sneak):
 
-Chestplate+Leggings：
 Blast Protection, Thorns
 
 1:Thorns III
@@ -185,20 +185,49 @@ Blast Protection
 2:Unbreaking III+Mending
 (2 Prior Work Penalty, Highest exp level:8, Total exp level:17)
 
-
 Other Protection, Thorns
 
-1:Thorns III
+1:ThornsIII
 2.Unbreaking III+Mending
-3:Protection IV/ Projectile Protection IV/Fire Protection IV
+3:Protection IV/Projectile Protection IV/Fire Protection IV
 (3 Prior Work Penalty, Highest exp level:12, Total exp level:28)
 
 Other Protection
 
-1:Protection IV/ Projectile Protection IV/Fire Protection IV
+1:Protection IV/Projectile Protection IV/Fire Protection IV
 2:Unbreaking III+Mending
 (2 Prior Work Penalty, Highest exp level:7, Total exp level:13)
 
+
+Leggings(Swift Sneak):
+Blast ProtectionThorns
+
+1:Swift SneakIII
+2.ThornsIII+Mending
+3:Blast Protection IV+Unbreaking III
+(3 Prior Work Penalty, Highest exp level:16, Total exp level:48)
+
+Blast Protection
+
+1:Swift SneakIII
+2:Blast Protection IV
+3:Unbreaking III+Mending
+(3 Prior Work Penalty, Highest exp level:12, Total exp level:32)
+
+
+Other Protection, Thorns
+
+1:Swift SneakIII
+2.ThornsIII+Mending
+3:Protection IV/Projectile Protection IV/Fire Protection IV+Unbreaking III
+(3 Prior Work Penalty, Highest exp level:16, Total exp level:44)
+
+Other Protection
+
+1:Swift SneakIII
+2:Protection IV/Projectile Protection IV/Fire Protection IV+Mending
+3:Unbreaking III
+(3 Prior Work Penalty, Highest exp level:12, Total exp level:28)
 
 
 Boots：

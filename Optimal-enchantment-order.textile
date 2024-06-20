@@ -73,14 +73,16 @@ Sword：
 (3 Prior Work Penalty, Highest exp level:11, Total exp level:33)
 
 Mace：
-------
+
 (Breach)
+
 1:Breach IV
 2:Wind Burst III+Unbreaking III
 3:Fire Aspect II+Mending
 (3 Prior Work Penalty, Highest exp level:11, Total exp level:34)
-------
+
 (Smite/Density)
+
 1:Wind Burst III
 2:Density V/Smite V/Bane of Arthropods V+Unbreaking III
 3:Fire Aspect II+Mending
